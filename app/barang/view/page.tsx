@@ -51,7 +51,7 @@ export default function ViewPage() {
 
   return ( 
   <> 
-  <div className="text-xl font-bold">Tampil Data Barang</div>
+  <div className="text-xl font-bold">Tampil Barang</div>
 
   {/* buat tombol untuk tambah data */}
   <div className="my-5 lg:text-right md:text-left text-center">
