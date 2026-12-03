@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import Image from "next/image";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -20,10 +21,26 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
+    data-theme="cupcake"
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="min-h-full flex flex-col">
+        {/* header */}  
+        <header>
+          <Image src="/logo.png" alt="Logo Asean" width={320} height={60} />
+        </header>
+
+        {/* content */}
+        <main>
+          {children}
+        </main>
+
+        {/* footer */}
+        <footer>
+          &copy; 2026 - Nabilatus Salamah (SI 24 DX)
+        </footer>
+      </body>
     </html>
   );
 }
