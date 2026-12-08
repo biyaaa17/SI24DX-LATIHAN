@@ -15,7 +15,7 @@ export default function AddPage() {
   }
   return (
     <>
-  <div className="text-xl font-bold">Tambah Data Barang</div>
+  <div className="text-xl font-bold">Tambah Data Barang 1 </div>
   {/* area form tambah data barang */}
   <div className="text-xl sm:grid-cols-2 grid-cols-1 gap-4">
     <div className="grid grid-rows-1 gap-0">
